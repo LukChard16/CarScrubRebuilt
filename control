@@ -1,0 +1,9 @@
+Package: com.123bnb.carscrubrebuilt
+Name: CarScrubRebuilt
+Version: 1.1-rebuild
+Architecture: iphoneos-arm64e
+Description: CarPlay 进度条点击跳转插件（以 CarScrub 1.0-tap4 为蓝本源码重建）：点进度条任意位置跳到对应时间。去掉原版异步回调 objc_setAssociatedObject 崩溃源，时长从本地 durationSnapshot 取，无白点。单 arm64e 切片。
+Maintainer: 123bnb
+Author: 123bnb (rebuild from Dcsyhi CarScrub tap4)
+Section: Tweaks
+Depends: mobilesubstrate
